@@ -7,9 +7,11 @@ I'm a computer engineering student at the University of Miami (class of 2028), f
 - Contributing to Corafia, an iOS app on the App Store, where I built the paywall and subscription flow.
 
 **Projects here**
-- [spotify-sorter](https://github.com/rsewtz/spotify-sorter): sorts liked songs by genre with the Claude API, a written rulebook and a labeled test set. Python.
+- [spotify-sorter](https://github.com/rsewtz/spotify-sorter): classifies songs by genre with the Claude API, a written rulebook and 12 hand-labeled test songs. Python. In progress.
 - [poly-trader](https://github.com/rsewtz/poly-trader): data layer for researching sports prediction markets. Python, 38 offline tests. On hold.
 
 **Tools I use:** Rust, React, Python, Swift, C, C++, Firebase, Stripe, RevenueCat
+
+**How I use AI:** I use Claude Code and Codex to boost my efficiency. I make the design decisions, and I test what I ship.
 
 [LinkedIn](https://www.linkedin.com/in/ryansewtz)
